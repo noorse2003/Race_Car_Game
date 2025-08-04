@@ -1,0 +1,20 @@
+Player Name: Aimen Noor
+Score: 8
+
+Player Name: Amna Noor
+Score: 5
+
+Player Name: Iqra Noor
+Score: 7
+Player Name: Saba
+Score: 12
+
+Player Name: Noor
+Score: 10
+
+Player Name: Saba
+Score: 12
+
+Player Name: Alia
+Score: 10
+
